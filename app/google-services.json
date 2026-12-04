@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982254984852",
+    "project_id": "arabiyah-f1a97",
+    "storage_bucket": "arabiyah-f1a97.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982254984852:android:a546cebacc4d549fad9e81",
+        "android_client_info": {
+          "package_name": "com.arabiyah.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFcrQ32Loib6OvulT74pcnDZ9a-zG012o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
